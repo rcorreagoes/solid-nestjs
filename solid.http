@@ -1,4 +1,4 @@
-@host = http://localhost:5001
+@host = http://localhost:3000
 
 ### Check that the API is running
 GET {{host}}/api/equation

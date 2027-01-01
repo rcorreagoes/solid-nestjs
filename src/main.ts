@@ -14,14 +14,14 @@ async function bootstrap() {
       .setVersion('1.0')
       .build();
     SwaggerModule.setup(
-      'openapi',
+      'swagger',
       app,
       () => SwaggerModule.createDocument(app, config),
-      { ui: false, raw: ['json'], jsonDocumentUrl: OPENAPI_PATH },
+      { raw: ['json'], jsonDocumentUrl: OPENAPI_PATH },
     );
     app.use('/scalar/v1', apiReference({ url: `/${OPENAPI_PATH}` }));
   }
 
-  await app.listen(process.env.PORT ?? 5001);
+  await app.listen(process.env.PORT ?? 3000);
 }
 await bootstrap();

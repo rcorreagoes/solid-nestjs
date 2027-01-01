@@ -11,7 +11,7 @@ npm install
 npm run start:dev
 ```
 
-Depois, abra http://localhost:5001/scalar/v1 para testar a API pelo navegador. Se preferir o editor, use as requisições prontas em [solid.http](solid.http).
+Depois, teste a API pelo navegador, no Swagger (http://localhost:3000/swagger) ou no Scalar (http://localhost:3000/scalar/v1). Se preferir o editor, use as requisições prontas em [solid.http](solid.http).
 
 Para usar outra porta, defina a variável `PORT`. Com `NODE_ENV=production`, a documentação não é publicada.
 
